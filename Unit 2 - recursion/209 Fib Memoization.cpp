@@ -17,11 +17,12 @@ long fibonacci(int n,  long* cache){
 }
 
 int main(){
+    // IMPORTANT NOTE: the user's input is zero indexed in this excercise for some reason
     int n;
     cin >> n;
 
     // using {} at the end automatically initializes all values to 0
-    long *cache = new long[n]{}; 
+    long *cache = new long[n + 1]{}; 
     long fib = fibonacci(n,cache);
 
     /*for(int i = 0; i < n; i++){
